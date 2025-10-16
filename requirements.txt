@@ -1,0 +1,5 @@
+boto3
+pyspark
+awswrangler
+redshift_connector
+pytest

@@ -1,0 +1,1 @@
+# Placeholder for AWS Glue Catalog setup script

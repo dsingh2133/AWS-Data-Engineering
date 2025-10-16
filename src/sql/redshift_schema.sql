@@ -1,0 +1,1 @@
+-- Placeholder for Redshift schema creation SQL script
